@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="deep_teal_bg">#12584E</color>
+    <color name="deep_teal_upper">#145E53</color>
+    <color name="deep_teal_lower">#104E45</color>
+    <color name="deep_teal_surface">#1A6B5F</color>
+    <color name="deep_teal_button_text">#105248</color>
+    <color name="mint_secondary">#CFE6E1</color>
+    <color name="mint_subtle">#A9CFC8</color>
+    <color name="white">#FFFFFF</color>
+    <color name="pill_pressed">#E6F3F0</color>
+</resources>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Weather Wardrobe</string>
+    <string name="widget_name">Weather Wardrobe</string>
+    <string name="widget_description">Storybook clothing rail showing what to wear based on your local weather.</string>
+    <string name="feels_like_label">Feels like</string>
+    <string name="time_7am">7AM</string>
+    <string name="time_2pm">2PM</string>
+    <string name="time_9pm">9PM</string>
+    <string name="btn_too_cold">Too cold</string>
+    <string name="btn_too_warm">Too warm</string>
+    <string name="default_headline">Rain gear</string>
+    <string name="default_delta">Today, 6° colder</string>
+    <string name="default_current">Feels 44°F now in San Francisco</string>
+    <string name="default_range">43–53°F</string>
+    <string name="rail_content_desc">Illustrated clothes hanging on a wardrobe rail</string>
+    <string name="bar_content_desc">Schedule bar showing when to wear this item</string>
+    <string name="refresh_content_desc">Tap to refresh weather forecast</string>
+</resources>

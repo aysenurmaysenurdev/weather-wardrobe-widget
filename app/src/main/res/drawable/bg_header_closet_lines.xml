@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="360dp"
+    android:height="110dp"
+    android:viewportWidth="360"
+    android:viewportHeight="110">
+    <!-- Subtle vertical closet wall panel lines running continuously behind the header into the rail -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M16.2,0 L16.2,110 M81.7,0 L81.7,110 M147.2,0 L147.2,110 M212.8,0 L212.8,110 M278.3,0 L278.3,110 M343.8,0 L343.8,110"
+        android:strokeColor="#17FFFFFF"
+        android:strokeWidth="1" />
+</vector>

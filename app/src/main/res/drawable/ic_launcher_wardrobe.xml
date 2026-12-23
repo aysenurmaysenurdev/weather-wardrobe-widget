@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Deep teal storybook card background -->
+    <path
+        android:fillColor="#12584E"
+        android:pathData="M0,0h108v108h-108z" />
+    <!-- Silver wardrobe rail -->
+    <path
+        android:fillColor="#DDEAE8"
+        android:pathData="M0,29h108v4.5h-108z" />
+    <!-- Curved hanger -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M54,28 C54,22 59,22 59,26 M54,28 L54,37 L34,46 M54,37 L74,46"
+        android:strokeColor="#E8F2F0"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:strokeWidth="3.2" />
+    <!-- Sunny yellow storybook rain jacket -->
+    <path
+        android:fillColor="#FDD853"
+        android:pathData="M43,40 Q54,35 65,40 L78,47 L85,76 L75,79 L70,60 L73,90 L35,90 L38,60 L33,79 L23,76 L30,47 Z" />
+    <!-- Jacket collar & center seam -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M39,45 Q54,57 69,45 M54,52 L54,89"
+        android:strokeColor="#BE8B1B"
+        android:strokeLineCap="round"
+        android:strokeWidth="2.4" />
+</vector>
